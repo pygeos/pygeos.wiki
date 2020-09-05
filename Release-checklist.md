@@ -10,8 +10,7 @@ Releasing:
 Packaging:
 
 * update on conda-forge (should be done automatically once the github release is made)
-* update pypi:
-  [* build wheel: ``python setup.py bdist_wheel --universal``]
-  * ``twine upload dist/*``
+* update pypi: ``twine upload dist/*``
+* generate wheels (see https://github.com/pygeos/pygeos-wheels)
 * update docs on readthedocs (trigger any build, to trigger that the new tag / version gets added)
 * send announcement (based on the github release notes)
