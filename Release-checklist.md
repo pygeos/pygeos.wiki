@@ -3,7 +3,7 @@ Releasing:
 * Make an empty release commit: ``git commit --allow-empty -m 'RLS: 0.6'``
 * Tag the commit using an annotated tag. ``git tag -a 0.6 -m "Version 0.6"``
 * Push the RLS commit ``git push upstream master``
-* Also push the tag! ``git push --tags ``
+* Also push the tag! ``git push upstream --tags ``
 * Create sdist: ``python setup.py sdist``
 * Make github release (ensure to add the sdist as asset)
 
