@@ -4,6 +4,7 @@ Releasing:
 * Tag the commit using an annotated tag. ``git tag -a 0.6 -m "Version 0.6"``
 * Push the RLS commit ``git push upstream master``
 * Also push the tag! ``git push upstream --tags ``
+* Remove cythonized files: ``python setup.py clean``
 * Create sdist: ``python setup.py sdist``
 * Make github release (ensure to add the sdist as asset)
 
